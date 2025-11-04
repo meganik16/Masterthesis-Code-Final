@@ -1,0 +1,17 @@
+schema,key,correct,wrong,avg_similarity,with_correct_embedding,with_wrong_embedding
+bank,company,2,677,0.442,103,576
+bank,complaint_original,9,670,0.466,65,614
+bank,complaint_summary,0,679,0.423,6,673
+bank,date_received,0,679,,0,679
+bank,issue,0,679,,0,679
+bank,product,32,647,,32,647
+bank,sub_issue,0,679,,0,679
+bank,sub_product,4,675,,4,675
+bank,submitted_via,639,40,,639,40
+cs,customer_problem,4,949,0.681,54,899
+cs,language,794,159,,794,159
+cs,priority,154,799,,154,799
+cs,queue,178,775,,178,775
+cs,subcategory,56,897,,56,897
+cs,subject,10,943,0.647,445,508
+cs,type,419,534,,419,534

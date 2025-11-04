@@ -1,0 +1,17 @@
+bitsandbytes==0.42.0
+datasets==3.6.0
+jsonschema==4.23.0
+kagglehub==0.3.12
+matplotlib==3.10.3
+numpy==2.2.5
+openai==1.82.0
+pandas==2.2.3
+peft==0.17.1
+scikit-learn==1.6.1
+streamlit==1.50.0
+torch==2.7.0
+tqdm==4.67.1
+transformers==4.51.3
+pydantic==2.11.5
+wandb
+trl 
